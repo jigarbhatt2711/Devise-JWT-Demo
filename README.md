@@ -143,26 +143,3 @@ end
 ```bash
 Authorization: Bearer <your_token>
 ```
-
----
-
-## 📂 Project Folder
-
-```
-devise-jwt-api-only-mode-for-authentication/
-```
-
----
-
-## ✅ Outcome
-
-* Stateless authentication using JWT
-* Secure API endpoints
-* Ready for frontend/mobile integration
-
----
-
-```
-
-If you want, I can also **add curl/Postman request examples or error handling section** to make it more interview/project ready.
-```
